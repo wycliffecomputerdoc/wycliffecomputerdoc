@@ -3,12 +3,9 @@
 [![GitHub followers](https://img.shields.io/github/followers/wycliffecomputerdoc?label=Follow&style=social)](https://github.com/wycliffecomputerdoc)
 [![Email](https://img.shields.io/badge/-gyambibiw@gmail.com-c14438?style=flat&logo=gmail&logoColor=white)](mailto:gyambibiw@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wycliffe-kwame-gyambibi-398b09263/)
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://twitter.com/your-twitter)
+[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://x.com/Computerdoc_1)
 
 
-![Wycliffe's GitHub stats](https://github-readme-stats.vercel.app/api?username=wycliffecomputerdoc&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wycliffecomputerdoc&layout=compact&theme=radical)
 
 ---
 
