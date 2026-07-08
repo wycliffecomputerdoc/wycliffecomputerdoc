@@ -56,6 +56,4 @@ Here are some projects you can explore — click a title to view the repo.
 
 ---
 
-Notes:
-- Replace the LinkedIn and Twitter badge links with your actual profiles if you want those badges to be active.
-- Tell me which repos you want to highlight and provide a 1–2 sentence description for each and I’ll refine the Spotlight Projects section.
+
