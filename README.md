@@ -1,61 +1,50 @@
-# Hi, I'm WYCLIFFE KWAME GYAMBIBI 👋
+<h1 align="center">Hi, I'm Wycliffe Kwame Gyambibi 👋</h1>
 
-[![GitHub followers](https://img.shields.io/github/followers/wycliffecomputerdoc?label=Follow&style=social)](https://github.com/wycliffecomputerdoc)
-[![Email](https://img.shields.io/badge/-gyambibiw@gmail.com-c14438?style=flat&logo=gmail&logoColor=white)](mailto:gyambibiw@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wycliffe-kwame-gyambibi-398b09263/)
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white)](https://x.com/Computerdoc_1)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1200&color=0A66C2&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;Cyber+Security+Enthusiast;Building+secure+and+scalable+digital+experiences" alt="Typing animation" />
+</p>
 
-
-
----
-
-- 👀 I’m interested in Full Stack Web Development and Cyber Security
-- 🌱 I’m currently learning BSc Computer Science and Full Stack Web Development
-- 💞️ I’m looking to collaborate on web & app development and cyber security
-- 📫 How to reach me: [gyambibiw@gmail.com](mailto:gyambibiw@gmail.com)
-- 😄 Pronouns: ...
-- ⚡ Fun fact: "How someone appears to the world is not always the way they lived."
+<p align="center">
+  <a href="https://github.com/wycliffecomputerdoc"><img src="https://img.shields.io/github/followers/wycliffecomputerdoc?label=Follow&style=for-the-badge" alt="GitHub followers" /></a>
+  <a href="mailto:gyambibiw@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-c14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/wycliffe-kwame-gyambibi-398b09263/"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/Computerdoc_1"><img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
+</p>
 
 ---
 
-## About me
-I build web apps and explore defensive and offensive security techniques. I enjoy working across the full stack — from UI to backend and deployment — while keeping security best practices in mind.
+## Professional Summary
+I build modern web applications and explore practical cyber security from both defensive and offensive perspectives. I enjoy taking ideas from interface design through backend implementation and deployment while applying secure development best practices.
+
+## Current Focus
+- 🎓 BSc Computer Science + Full Stack Web Development
+- 🔐 Web application security, OWASP-aligned thinking, and vulnerability assessment
+- 🤝 Open to collaboration on impactful web/app and security-focused projects
 
 ## Spotlight Projects
-Here are some projects you can explore — click a title to view the repo.
-
 - [AI-SPEECH-TO-TEXT-APP](https://github.com/wycliffecomputerdoc/AI-SPEECH-TO-TEXT-APP) — AI speech-to-text app built with Next.js, Tailwind CSS, Neon, Polar, and Modal.
-- [next-expense-tracker-ai-main](https://github.com/wycliffecomputerdoc/next-expense-tracker-ai-main) — AI-powered expense tracker using Next.js 15, Tailwind CSS, Prisma, and OpenAI for intelligent categorization and analytics.
-- [ai-interview](https://github.com/wycliffecomputerdoc/ai-interview) — AI interview helper for generating questions and mock interviews.
-- [Ai-resume-Analyzer](https://github.com/wycliffecomputerdoc/Ai-resume-Analyzer) — Resume analyzer that scores and suggests improvements using AI.
-- [bite-smart-restaurant](https://github.com/wycliffecomputerdoc/bite-smart-restaurant) — Smart restaurant demo app with ordering UI and features.
-- [server-driven-compose](https://github.com/wycliffecomputerdoc/server-driven-compose) — Server-driven UI approaches in Jetpack Compose with Firebase.
-- [challenge-two-3392722](https://github.com/wycliffecomputerdoc/challenge-two-3392722) — Search suggestion system implemented in JavaScript.
-- [skills-introduction-to-repository-management](https://github.com/wycliffecomputerdoc/skills-introduction-to-repository-management) — Exercise: introduction to repository management.
+- [next-expense-tracker-ai-main](https://github.com/wycliffecomputerdoc/next-expense-tracker-ai-main) — AI-powered expense tracker using Next.js 15, Tailwind CSS, Prisma, and OpenAI for smart categorization and insights.
+- [ai-interview](https://github.com/wycliffecomputerdoc/ai-interview) — AI interview assistant for generating questions and mock interview practice.
+- [Ai-resume-Analyzer](https://github.com/wycliffecomputerdoc/Ai-resume-Analyzer) — AI-based resume analyzer with scoring and actionable suggestions.
+- [bite-smart-restaurant](https://github.com/wycliffecomputerdoc/bite-smart-restaurant) — Smart restaurant demo app with a modern ordering experience.
+- [server-driven-compose](https://github.com/wycliffecomputerdoc/server-driven-compose) — Server-driven UI experiments in Jetpack Compose with Firebase.
 
-(For more projects, see my repositories: https://github.com/wycliffecomputerdoc)
+Explore more here: https://github.com/wycliffecomputerdoc?tab=repositories
 
----
+## Tech Stack
+- **Languages:** HTML, CSS, JavaScript, Python
+- **Frontend:** React, Next.js, Tailwind CSS, Bootstrap
+- **Backend:** Node.js, Express, Prisma
+- **Databases:** MongoDB, PostgreSQL
+- **Tools & DevOps:** Git, Docker, GitHub Actions
+- **Cyber Security:** Basic pentesting, OWASP Top 10, vulnerability scanning
 
-## Skills
-- Languages: HTML, CSS, JavaScript, Python
-- Frontend: React, Next.js, Tailwind CSS, Bootstrap
-- Backend: Node.js, Express, Prisma
-- Databases: MongoDB, PostgreSQL
-- Tools & DevOps: Git, Docker, GitHub Actions
-- Cyber Security: basic pentesting, OWASP Top 10, vulnerability scanning
+## GitHub Activity
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=wycliffecomputerdoc&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wycliffecomputerdoc&layout=compact&theme=transparent&hide_border=true" alt="Top languages" height="165" />
+</p>
 
-## What I’m learning
-- Advanced full-stack patterns
-- Web application security and penetration testing
-- Containerization and CI/CD
-
-## Get in touch
-- Email: [gyambibiw@gmail.com](mailto:gyambibiw@gmail.com)
-- Available for collaboration on web/app development and cyber security projects.
-
----
-
-Notes:
-- Replace the LinkedIn and Twitter badge links with your actual profiles if you want those badges to be active.
-- Tell me which repos you want to highlight and provide a 1–2 sentence description for each and I’ll refine the Spotlight Projects section.
+## Contact
+- 📫 Email: [gyambibiw@gmail.com](mailto:gyambibiw@gmail.com)
+- 💬 Available for collaboration on web/app development and cyber security initiatives
