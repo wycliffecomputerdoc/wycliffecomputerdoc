@@ -28,7 +28,6 @@ Here are some projects you can explore — click a title to view the repo.
 - [next-expense-tracker-ai-main](https://github.com/wycliffecomputerdoc/next-expense-tracker-ai-main) — AI-powered expense tracker using Next.js 15, Tailwind CSS, Prisma, and OpenAI for intelligent categorization and analytics.
 - [ai-interview](https://github.com/wycliffecomputerdoc/ai-interview) — AI interview helper for generating questions and mock interviews.
 - [Ai-resume-Analyzer](https://github.com/wycliffecomputerdoc/Ai-resume-Analyzer) — Resume analyzer that scores and suggests improvements using AI.
-- [bite-smart-restaurant](https://github.com/wycliffecomputerdoc/bite-smart-restaurant) — Smart restaurant demo app with ordering UI and features.
 - [server-driven-compose](https://github.com/wycliffecomputerdoc/server-driven-compose) — Server-driven UI approaches in Jetpack Compose with Firebase.
 - [challenge-two-3392722](https://github.com/wycliffecomputerdoc/challenge-two-3392722) — Search suggestion system implemented in JavaScript.
 - [skills-introduction-to-repository-management](https://github.com/wycliffecomputerdoc/skills-introduction-to-repository-management) — Exercise: introduction to repository management.
